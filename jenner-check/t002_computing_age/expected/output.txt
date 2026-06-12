@@ -1,0 +1,11 @@
+                                                Age Calculation Results                                                 
+
+  Obs     NAME   BDAY  CURRENT  AGE
+    1  joe       9376    23376   38
+    2  john     12084    23376   30
+    3  amy       8781    23376   39
+    4  susan     2599    23376   56
+    5  michael   5796    23376   48
+    6  lee      11142    23376   33
+    7  sally    11439    23376   32
+

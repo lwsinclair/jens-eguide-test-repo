@@ -1,0 +1,7 @@
+                                                    Left Join Result                                                    
+
+  Obs  KEY  FLAGVAR
+    1    1  yes
+    2    4  yes
+    3    2  no
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_adding_leading_zeros",
+  "source_file": "adding_leading_zeros_to_char_var.sas",
+  "source_blob_sha": "1305adf2af495d175b032bdbe3f6e9b5b23dfe42",
+  "source_commit": "d7c44011a594b7dd1ccda9adc997bc82d8e1b179",
+  "tier": "real_data",
+  "notes": "DATA step with inline DATALINES; pads character strings to 20 bytes using REPEAT/LENGTH; no edits needed beyond adding PROC PRINT"
+}

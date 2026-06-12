@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T14:57:30Z",
+  "_captured_run_id": "r_019ebc5634cf7f12a76026a41f8e158a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote drop (10 rows, 6 columns).",
+    "NOTE: Output dataset drop_sum has 6 observations"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T14:57:30Z",
+  "_captured_run_id": "r_019ebc560fd775b3bab0690a5996c359",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT q1f defined",
+    "NOTE: Wrote all_data (17 rows",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

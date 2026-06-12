@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_computing_age",
+  "source_file": "computing_a_person_s_age.sas",
+  "source_blob_sha": "ae0c6b6abb873796fac3919f87e8125977d9ee55",
+  "source_commit": "d7c44011a594b7dd1ccda9adc997bc82d8e1b179",
+  "tier": "real_data",
+  "notes": "Age calculation from birthdate; TODAY() replaced with fixed date 01jan2024 for determinism; sally year abbreviation expanded to 1991"
+}

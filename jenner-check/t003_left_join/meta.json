@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_left_join",
+  "source_file": "left_join_example.sas",
+  "source_blob_sha": "d492ade300ee2228b0262c240299ef2182ae16c9",
+  "source_commit": "d7c44011a594b7dd1ccda9adc997bc82d8e1b179",
+  "tier": "real_data",
+  "notes": "PROC SQL left join with CASE WHEN flag; added QUIT statement which was missing in original; otherwise identical"
+}

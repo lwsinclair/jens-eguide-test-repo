@@ -1,0 +1,44 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT q1f defined (6 ranges).
+NOTE: FORMAT p1f defined (7 ranges).
+NOTE: FORMAT r1f defined (3 ranges).
+NOTE: FORMAT s1f defined (2 ranges).
+NOTE: FORMAT t1f defined (3 ranges).
+NOTE: FORMAT o1f defined (9 ranges).
+NOTE: DATA prog6_1_9_1
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote prog6_1_9_1 (10 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA prog5_1_9_1
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote prog5_1_9_1 (7 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA all_data
+
+
+NOTE: Read 10 rows from prog6_1_9_1.
+NOTE: Read 17 rows from prog5_1_9_1.
+NOTE: Wrote all_data (17 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_program_q1.spec.json
+NOTE: PROC FREQ statement used.
